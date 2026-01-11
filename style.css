@@ -34,7 +34,7 @@ body {
 
 .card img {
   width: 100%;
-  height: 260px;   /* was 220px */
+  height: 400px;   /* was 220px */
   object-fit: cover;
   border-radius: 20px;
   margin-bottom: 18px;
