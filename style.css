@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, black, #0f172a, #7f1d1d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  width: 90vw;
+  max-width: 480px;
+  min-height: 420px;
+
+  background: rgba(0,0,0,0.85);
+  border-radius: 28px;
+  padding: 26px;
+  text-align: center;
+  position: relative;
+
+  border: 1px solid rgba(255,0,0,0.4);
+  box-shadow: 0 0 40px rgba(255,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;   /* was 220px */
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+
+h1 {
+  color: #fca5a5;
+  font-size: 20px;
+  margin-bottom: 20px;
+  animation: slideUp 0.6s ease;
+}
+
+.buttons button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(255,0,0,0.4);
+}
+
+.buttons button:hover {
+  background: #ef4444;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Final message */
+#final-message {
+  margin-top: 20px;
+  animation: pop 0.6s ease;
+}
+
+#final-message i {
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.main {
+  color: #f472b6;
+  font-weight: bold;
+}
+
+.sub {
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.sign {
+  color: #fca5a5;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* Floating hearts */
+.hearts span {
+  position: absolute;
+  color: #ef4444;
+  animation: float 6s infinite;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(300px); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(-100px); opacity: 0; }
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+/* Add these to your CSS file */
+#choice-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+#yes-btn, #no-btn {
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* For shrinking the no button */
+.shrink {
+  transform: scale(0.8);
+  opacity: 0.8;
+}
+
+.shrink-more {
+  transform: scale(0.6);
+  opacity: 0.6;
+}
+
+.shrink-vanish {
+  transform: scale(0.4);
+  opacity: 0.4;
+}
+
+.shrink-gone {
+  transform: scale(0.1);
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* For growing the yes button */
+.grow {
+  transform: scale(1.1);
+}
+
+.grow-more {
+  transform: scale(1.2);
+}
+
+.grow-big {
+  transform: scale(1.3);
+}
+
+.grow-huge {
+  transform: scale(1.4);
+}
+/* Add to your existing CSS */
+#yes-btn, #no-btn {
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#yes-btn {
+  margin-right: 10px;
+}
+
+/* Shrinking classes for No button */
+.shrink { transform: scale(0.8); opacity: 0.8; }
+.shrink-more { transform: scale(0.6); opacity: 0.6; }
+.shrink-vanish { transform: scale(0.4); opacity: 0.4; }
+.shrink-gone { transform: scale(0.1); opacity: 0; visibility: hidden; }
+
+/* Growing classes for Yes button */
+.grow { transform: scale(1.1); }
+.grow-more { transform: scale(1.2); }
+.grow-big { transform: scale(1.3); }
+.grow-huge { transform: scale(1.4); }
+
+/* Hidden class should ensure no display */
+.hidden {
+  display: none !important;
+}
+/* Add to your existing CSS */
+
+/* Music Indicator */
+#music-indicator {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 0, 0, 0.4);
+  border-radius: 50px;
+  padding: 8px 15px;
+  color: #fca5a5;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 1000;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+#music-indicator:hover {
+  opacity: 1;
+}
+
+#music-indicator i {
+  color: #ef4444;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  padding: 10px 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.music-btn:hover {
+  transform: scale(1.1);
+}
+/* Surprise Button */
+.surprise-btn {
+  margin-top: 20px;
+  background: #ec4899;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.5);
+  animation: pulse 1.8s infinite;
+}
+
+.surprise-btn:hover {
+  background: #f472b6;
+}
+
+/* Hug Slide */
+#hug-slide {
+  animation: fade 0.6s ease;
+}
+
+.hug-gif {
+  width: 100%;
+  max-height: 260px;
+  object-fit: contain;
+  border-radius: 18px;
+  margin-bottom: 15px;
+}
+
+.hug-text {
+  color: #fca5a5;
+  font-size: 18px;
+}
+.surprise-gif {
+  margin-top: 18px;
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  border-radius: 16px;
+  animation: fade 0.6s ease;
+}

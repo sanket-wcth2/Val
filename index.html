@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Virtual Gift</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+
+      <!-- Floating Hearts -->
+      <div class="hearts"></div>
+
+      <!-- Image -->
+      <img id="slide-image" src="images/ananya-1.jpg" alt="Memory">
+
+      <!-- Text -->
+      <h1 id="slide-text">Ananya ❤️</h1>
+
+      <!-- Buttons -->
+      <!-- Replace the buttons section in your HTML -->
+<div class="buttons">
+  <button id="next-btn">Continue 💖</button>
+  <button id="yes-btn" class="hidden">Yes 💖</button>
+  <button id="no-btn" class="hidden">No</button>
+</div>
+
+      <!-- Final Message -->
+      <div id="final-message" class="hidden">
+  <i data-lucide="sparkles"></i>
+  <p class="main">You’ve made this cook the happiest man alive 🌹</p>
+  <p class="sub">From this moment on, my heart belongs to you.</p>
+  <p class="sign">— Abhinav ❤️</p>
+
+  <button id="surprise-btn" class="surprise-btn">
+    Click here for surprise 💝
+  </button>
+  <img 
+  src="images/surprise.gif" 
+  alt="Cute surprise"
+  class="surprise-gif"
+/>
+
+</div>
+
+<!-- Hug Surprise Slide -->
+<div id="hug-slide" class="hidden">
+  <img src="images/hug.gif" alt="Hug" class="hug-gif">
+  <h2 class="hug-text">This is how tight I want to hug you 🤍</h2>
+</div>
+  <!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="music/bg.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Music Toggle Button -->
+<button id="music-toggle" class="music-btn">🔊</button>
+
+
+  <!-- JS -->
+  <script src="script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>
